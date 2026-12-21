@@ -1,2 +1,5 @@
-# Exclude optional local Python ML scripts from Vercel Next.js deployments
-ml/
+# Exclude Python caches, virtual environments, and offline training artifacts
+ml/__pycache__/
+ml/.venv/
+ml/artifacts/
+*.joblib
