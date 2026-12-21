@@ -1,0 +1,2 @@
+# Exclude optional local Python ML scripts from Vercel Next.js deployments
+ml/
